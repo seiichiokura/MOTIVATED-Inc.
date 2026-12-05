@@ -1,0 +1,13 @@
+---
+import { isContentPage, publicFiles, readPublicFile } from '../../scripts/site-output.mjs';
+
+export function getStaticPaths() {
+  return publicFiles.filter(isContentPage).map(file => ({
+    params: { page: file.slice(0, -'.html'.length) },
+    props: { file },
+  }));
+}
+
+const document = (await readPublicFile(Astro.props.file)).toString('utf8');
+---
+<Fragment set:html={document} />

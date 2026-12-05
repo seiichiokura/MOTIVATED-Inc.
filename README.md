@@ -12,7 +12,9 @@
 
 ## 公開するファイル
 
-`npm run build` が `scripts/public-files.json` に記載されたファイルから `dist` を毎回作り直します。新規ページ・画像を公開するときは、この一覧にサイトルートからのパスを追加します。公開ファイルに含まれる文章・ソースは誰でも取得できるため、認証情報はサイトの HTML、CSS、画像などに書き込まないでください。
+`npm run build` で Astro が `scripts/public-files.json` に記載されたファイルだけを `dist` に生成します。新規ページ・画像を公開するときは、この一覧にサイトルートからのパスを追加します。公開ファイルに含まれる文章・ソースは誰でも取得できるため、認証情報はサイトの HTML、CSS、画像などに書き込まないでください。
+
+Astro のページルートは既存 HTML をそのまま描画します。ディレクトリのトップ、画像・CSS・転送定義は Astro の静的エンドポイントが従来と同じファイル名で出力します。ページ本体の編集先は既存の HTML ファイルです。
 
 Wrangler は `wrangler.jsonc` の指定に従い `dist` だけを読み込みます。既存の .html、旧URLの301、ディレクトリのトップを維持します。問い合わせの送信先は現在未設定で、診断はブラウザ内で完結します。
 
@@ -71,3 +73,11 @@ Wrangler は `wrangler.jsonc` の指定に従い `dist` だけを読み込みま
 ローカルで本番に近い HTTPS 条件を使う場合は `SITE_DIST_HTTPS=1 npm run test:dist` を実行します。自己署名証明書の許容は、このローカルモードだけに適用します。
 
 Vimeo の実再生とページの画像比較は同じテストで行います。Vimeo 内の Cloudflare スクリプトによる親フレームへのアクセス拒否はレポートの `Vimeo iframe diagnostics` に残ります。画像比較では撮影時だけ背景動画をマスクし、トップの写真と表示アニメーションを固定します。画像の寸法は厳密に比較し、文字や輪郭の微小な描画差は全画素の0.07%まで許容します。
+
+## Astro 移行前後を比較する
+
+移行前の基準は GitHub の `baseline/cloudflare-static-site` にあるコミット `eaf26c9` です。Astro の生成物は、移行前の配信ファイルと同じパスで出力します。Cloudflare は `wrangler.jsonc` の `previews` 設定を使い、`npx wrangler preview` で確認用環境を作成できます。
+
+1. `npm run preview:dist` で [Astro のローカルプレビュー](http://127.0.0.1:8787/) を開きます。
+2. `npm run verify:assets` で、Astro の公開ファイル、旧URL、非公開パスを照合します。移行前の Cloudflare URL と内容を比較する場合は、その URL を `SITE_TEST_URL` に指定します。
+3. `SITE_DIST_HTTPS=1 npm run test:dist` で、既存の基準画像とブラウザで比較します。移行結果の確認中は `--update-snapshots` を付けずに実行します。
