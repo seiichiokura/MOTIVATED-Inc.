@@ -1,0 +1,12 @@
+# Publish only if your platform supports Netlify/Cloudflare Pages _redirects syntax.
+/case_antwerp_ec.html /growth/cases/case_antwerp_ec.html 301
+/case_ciso.html /marketing/cases/case_ciso.html 301
+/case_global_conference.html /marketing/cases/case_global_conference.html 301
+/case_kioke_shoyu.html /growth/cases/case_kioke_shoyu.html 301
+/case_luxury_hotel.html /marketing/cases/case_luxury_hotel.html 301
+/case_tokachi_stay.html /marketing/cases/case_tokachi_stay.html 301
+/case_youpace.html /marketing/cases/case_youpace.html 301
+/growth.html /growth/index.html 301
+/marketing.html /marketing/index.html 301
+/operations.html /operations/index.html 301
+/organization.html /organization/index.html 301

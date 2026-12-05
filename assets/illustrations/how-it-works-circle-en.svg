@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-label="Each new creation inspires the next: REDESIGN, REFINE, CONFIDENCE, CULTURE">
+<defs><marker id="arrow" markerWidth="11" markerHeight="11" refX="7" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L10,5.5 L1,10 Z" fill="#fff"/></marker>
+<radialGradient id="paper"><stop offset="0" stop-color="#f4f5f5"/><stop offset="1" stop-color="#eef0f0"/></radialGradient><mask id="mot-hollow-ring"><rect width="1254" height="1254" fill="white"/><circle cx="625.4" cy="609" r="270" fill="black"/></mask></defs>
+
+<circle cx="625.4" cy="609" r="522" fill="#050505" mask="url(#mot-hollow-ring)"/>
+
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12" marker-end="url(#arrow)">
+  <path d="M 815.11 236.57 A 417.81 417.81 0 0 1 1018.04 465.94"/>
+  <path d="M 1018.04 751.74 A 417.81 417.81 0 0 1 815.11 981.11"/>
+  <path d="M 435.75 981.11 A 417.81 417.81 0 0 1 232.82 751.74"/>
+  <path d="M 232.82 465.94 A 417.81 417.81 0 0 1 435.75 236.57"/>
+</g>
+<g fill="#fff" font-family="Georgia,'Times New Roman',serif" font-weight="normal" text-anchor="middle" font-size="43">
+<text x="625" y="209">REDESIGN</text><text x="1021" y="579">REFINE</text><text x="625" y="999">CONFIDENCE</text><text x="229" y="580">CULTURE</text></g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+<text x="625" y="243">Design the change</text><text x="625" y="273">process</text>
+<text x="1021" y="619"><tspan x="1021">Refine through</tspan><tspan x="1021" dy="29">practice</tspan></text>
+<text x="625" y="1039">Build will and confidence</text>
+<text x="229" y="618"><tspan x="229">Embed change</tspan><tspan x="229" dy="29">in the organization</tspan></text>
+</g>
+<circle cx="625.4" cy="609" r="270" fill="#f6f6f4" stroke="#191b1b" stroke-width="3"/>
+<g fill="#191b1b" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="normal">
+<text x="625.4" y="585" font-size="52">Each new creation</text>
+<text x="625.4" y="665" font-size="52">inspires the next.</text>
+</g></svg>
