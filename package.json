@@ -1,0 +1,1 @@
+{"name":"motivated-corporate-site","private":true,"scripts":{"dev":"python3 scripts/preview.py","test":"PLAYWRIGHT_BROWSERS_PATH=.browsers playwright test","setup:browsers":"PLAYWRIGHT_BROWSERS_PATH=.browsers playwright install chromium --only-shell"},"devDependencies":{"@playwright/test":"1.65.2"}}
