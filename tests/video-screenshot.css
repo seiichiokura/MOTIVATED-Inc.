@@ -1,0 +1,13 @@
+/* Freeze background photography and motion for visual comparison. */
+  .hero-photo-layer .hero-photo {
+    transition: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+  .hero-photo-layer .hero-photo:first-child {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: scale(1.11) !important;
+  }
+  .focus-reveal { filter: none !important; opacity: 1 !important; transform: none !important; }
+  #view-loop-viewport .loop-runner { opacity: 0 !important; }
